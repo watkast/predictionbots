@@ -1,22 +1,21 @@
 # Trend paper book (signals only, no orders)
 
-generated 2026-12-01T10:59:27.380664+00:00
+generated 2026-12-02T17:38:33.668109+00:00
 
 | strategy | ticks | rebalances | NAV $ | pnl $ | costs $ | max DD | drift | price date | stale days | since |
 |---|---|---|---|---|---|---|---|---|---|---|
-| ensemble | 32 | 2 | 9621.17 | -378.83 | 4.49 | -0.0805 | 0.011 | 2026-11-30 | 1 | 2026-10-16 |
+| ensemble | 33 | 3 | 9717.42 | -282.58 | 5.11 | -0.0805 | 0.210 | 2026-12-02 | 0 | 2026-10-16 |
 
 ## ensemble: current vs target weights
 
 | symbol | held | target |
 |---|---|---|
-| DBC | 0.062 | 0.067 |
-| EEM | 0.033 | 0.033 |
-| EFA | 0.398 | 0.400 |
-| GLD | 0.031 | 0.033 |
-| IWM | 0.067 | 0.067 |
-| QQQ | 0.066 | 0.067 |
-| SPY | 0.067 | 0.067 |
-| VNQ | 0.034 | 0.033 |
+| DBC | 0.032 | 0.032 |
+| EEM | 0.032 | 0.032 |
+| EFA | 0.355 | 0.355 |
+| IWM | 0.032 | 0.032 |
+| QQQ | 0.032 | 0.032 |
+| SPY | 0.064 | 0.064 |
+| VNQ | 0.064 | 0.064 |
 
 price sources: DBC=yfinance, EEM=yfinance, EFA=yfinance, GLD=yfinance, IEF=yfinance, IWM=yfinance, QQQ=yfinance, SPY=yfinance, TLT=yfinance, VNQ=yfinance
