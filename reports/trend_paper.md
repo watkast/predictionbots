@@ -1,6 +1,6 @@
 # Trend paper book (signals only, no orders)
 
-generated 2026-12-05T03:41:57.314565+00:00
+generated 2026-12-05T13:42:06.723025+00:00
 
 | strategy | ticks | rebalances | NAV $ | pnl $ | costs $ | max DD | drift | price date | stale days | since |
 |---|---|---|---|---|---|---|---|---|---|---|

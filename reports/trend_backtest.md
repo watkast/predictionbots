@@ -1,8 +1,8 @@
 # Trend / momentum backtest (monthly ETF, overnight holds only)
 
-generated 2026-11-28T13:31:07.592536+00:00  synthetic=False
+generated 2026-12-05T13:41:32.807904+00:00  synthetic=False
 
-Daily closes 1993-01-29 .. 2026-11-27 (8516 days); cash sleeve earns fred. Costs: 1 bp spread + 2 bp slippage per trade, zero commission; signal at month-end close, executed next close.
+Daily closes 1993-01-29 .. 2026-12-04 (8521 days); cash sleeve earns fred. Costs: 1 bp spread + 2 bp slippage per trade, zero commission; signal at month-end close, executed next close.
 
 | symbol | first date | source | dividend-adjusted |
 |---|---|---|---|
@@ -19,12 +19,12 @@ Daily closes 1993-01-29 .. 2026-11-27 (8516 days); cash sleeve earns fred. Costs
 
 | name | cagr | ann_vol | sharpe | max_drawdown | worst_year | worst_year_ret | annual_turnover | cost_drag_ann | avg_cash_weight | start | end |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| tsmom | 0.0783 | 0.1159 | 0.4874 | -0.3249 | 2000 | -0.2463 | 1.3600 | 0.0004 | 0.3448 | 1993-02-01 | 2026-11-27 |
-| sma | 0.0754 | 0.1086 | 0.4881 | -0.2933 | 2000 | -0.1359 | 1.9093 | 0.0006 | 0.3173 | 1993-02-01 | 2026-11-27 |
-| gem | 0.0985 | 0.1516 | 0.5270 | -0.3372 | 2022 | -0.1660 | 2.5719 | 0.0008 | 0.1272 | 1993-02-01 | 2026-11-27 |
-| ensemble | 0.0739 | 0.0901 | 0.5520 | -0.1926 | 2022 | -0.0853 | 1.8565 | 0.0006 | 0.3580 | 1993-02-01 | 2026-11-27 |
-| spy_bh | 0.1059 | 0.1856 | 0.4972 | -0.5519 | 2008 | -0.3680 | 0.0296 | 0.0000 | 0.0000 | 1993-02-01 | 2026-11-27 |
-| sixty_forty | 0.0820 | 0.1061 | 0.5549 | -0.3218 | 2008 | -0.1770 | 0.2228 | 0.0001 | 0.1124 | 1993-02-01 | 2026-11-27 |
+| tsmom | 0.0784 | 0.1159 | 0.4884 | -0.3249 | 2000 | -0.2463 | 1.3652 | 0.0004 | 0.3447 | 1993-02-01 | 2026-12-04 |
+| sma | 0.0756 | 0.1086 | 0.4893 | -0.2933 | 2000 | -0.1359 | 1.9198 | 0.0006 | 0.3175 | 1993-02-01 | 2026-12-04 |
+| gem | 0.0988 | 0.1516 | 0.5287 | -0.3372 | 2022 | -0.1660 | 2.5704 | 0.0008 | 0.1271 | 1993-02-01 | 2026-12-04 |
+| ensemble | 0.0741 | 0.0901 | 0.5539 | -0.1926 | 2022 | -0.0853 | 1.8616 | 0.0006 | 0.3580 | 1993-02-01 | 2026-12-04 |
+| spy_bh | 0.1058 | 0.1855 | 0.4969 | -0.5519 | 2008 | -0.3680 | 0.0295 | 0.0000 | 0.0000 | 1993-02-01 | 2026-12-04 |
+| sixty_forty | 0.0819 | 0.1060 | 0.5535 | -0.3218 | 2008 | -0.1770 | 0.2228 | 0.0001 | 0.1123 | 1993-02-01 | 2026-12-04 |
 
 ## Walk-forward (ensemble; 27 grid points, chosen on the prior train window by Sharpe)
 
@@ -46,20 +46,20 @@ Daily closes 1993-01-29 .. 2026-11-27 (8516 days); cash sleeve earns fred. Costs
 | 2016 | 2006-2015 | {'tsmom_lookback': 12, 'sma_months': 12, 'target_vol': 0.1} | 0.56 | 0.0260 | 0.37 | -0.0441 |
 | 2017 | 2007-2016 | {'tsmom_lookback': 12, 'sma_months': 10, 'target_vol': 0.1} | 0.47 | 0.1564 | 2.70 | -0.0175 |
 | 2018 | 2008-2017 | {'tsmom_lookback': 12, 'sma_months': 10, 'target_vol': 0.08} | 0.62 | -0.0443 | -0.65 | -0.1140 |
-| 2019 | 2009-2018 | {'tsmom_lookback': 9, 'sma_months': 10, 'target_vol': 0.1} | 0.53 | 0.1338 | 1.75 | -0.0314 |
+| 2019 | 2009-2018 | {'tsmom_lookback': 12, 'sma_months': 8, 'target_vol': 0.12} | 0.53 | 0.1288 | 1.67 | -0.0341 |
 | 2020 | 2010-2019 | {'tsmom_lookback': 9, 'sma_months': 10, 'target_vol': 0.08} | 0.60 | -0.0126 | -0.04 | -0.1926 |
 | 2021 | 2011-2020 | {'tsmom_lookback': 9, 'sma_months': 8, 'target_vol': 0.12} | 0.50 | 0.1826 | 1.74 | -0.0386 |
 | 2022 | 2012-2021 | {'tsmom_lookback': 9, 'sma_months': 10, 'target_vol': 0.12} | 0.71 | -0.0903 | -1.50 | -0.1035 |
 | 2023 | 2013-2022 | {'tsmom_lookback': 9, 'sma_months': 8, 'target_vol': 0.12} | 0.53 | 0.0313 | -0.31 | -0.0730 |
 | 2024 | 2014-2023 | {'tsmom_lookback': 9, 'sma_months': 8, 'target_vol': 0.12} | 0.39 | 0.1421 | 0.91 | -0.0598 |
 | 2025 | 2015-2024 | {'tsmom_lookback': 9, 'sma_months': 8, 'target_vol': 0.12} | 0.40 | 0.1448 | 0.90 | -0.1155 |
-| 2026 | 2016-2025 | {'tsmom_lookback': 9, 'sma_months': 8, 'target_vol': 0.12} | 0.56 | 0.0532 | 0.22 | -0.0930 |
+| 2026 | 2016-2025 | {'tsmom_lookback': 9, 'sma_months': 8, 'target_vol': 0.12} | 0.56 | 0.0601 | 0.27 | -0.0930 |
 
-OOS chained: CAGR 0.0674, vol 0.0899, Sharpe 0.57, max DD -0.1926, worst year 2022 (-0.0903), 83% of years positive, years 2003-2026
+OOS chained: CAGR 0.0675, vol 0.0899, Sharpe 0.57, max DD -0.1926, worst year 2022 (-0.0903), 83% of years positive, years 2003-2026
 
 ## Reality
 
-* Post-publication decay: published trend/momentum Sharpe roughly halves out of sample (McLean & Pontiff; arxiv 2105.01380). OOS Sharpe 0.57 -> expect ~0.29; OOS CAGR 0.0674 vs mean cash yield 0.0383 -> haircut excess ~0.0146/yr.
+* Post-publication decay: published trend/momentum Sharpe roughly halves out of sample (McLean & Pontiff; arxiv 2105.01380). OOS Sharpe 0.57 -> expect ~0.29; OOS CAGR 0.0675 vs mean cash yield 0.0383 -> haircut excess ~0.0146/yr.
 * On a $10k account that excess is tens to a few hundred dollars a year; the drawdowns are not haircut.
 
 ## Reading this
