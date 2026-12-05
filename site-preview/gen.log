@@ -1,4 +1,4 @@
-series cache: 6419 entries from cache/series_meta.json
+series cache: 6450 entries from cache/series_meta.json
   https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
   https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
   https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
@@ -7,11 +7,12 @@ series cache: 6419 entries from cache/series_meta.json
   https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
   https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
   https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
-kalshi: 159100 open markets in 160 pages
-kalshi: 5256 series, 31 to fetch (5225 cached)
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+kalshi: 166441 open markets in 167 pages
+kalshi: 5214 series, 9 to fetch (5205 cached)
 nws: forecasts for 23 of 23 stations
 odds: no ODDS_API_KEY; sports real-world odds off
 pmus market keys: ['active', 'archived', 'assetPriceTerms', 'bestAskQuote', 'bestBidQuote', 'category', 'closed', 'color', 'comboEnabled', 'contractTermsUrl', 'createdAt', 'description', 'endDate', 'ep3Status', 'ep3SyncedAt', 'eventSubcategory', 'feeCoefficient', 'gameStartTime', 'hidden', 'id', 'image', 'manualActivation', 'marketSides', 'marketType', 'minimumTradeQty', 'orderPriceMinTickSize', 'outcomePrices', 'outcomes', 'politics', 'question', 'singlesRfqConfig', 'slug', 'sportsMarketType', 'sportsMarketTypeV2', 'startDate', 'status', 'subtitle', 'tags', 'title', 'titleShort', 'updatedAt']
-pmus: 57132 markets in 116 pages
-wrote 12477 series pages + index + sitemap to site/dist/markets
-weather: 276 contracts with market and forecast probabilities
+pmus: 65899 markets in 134 pages
+wrote 13557 series pages + index + sitemap to site/dist/markets
+weather: 168 contracts with market and forecast probabilities
