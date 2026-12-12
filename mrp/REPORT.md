@@ -1,30 +1,30 @@
 # Mr. P — gate report
 
-Updated 2026-12-12T05:34:34Z by `run-20261212T0047-48908315929` (last 3 days of data). Read-only recorder — it never places orders.
+Updated 2026-12-12T05:47:29Z by `run-20261212T0047-48908315929` (last 3 days of data). Read-only recorder — it never places orders.
 Kit and docs: `mrp/README.md` on the `mrp` branch. Per-window detail: `mrp/windows.csv`.
 
 ```
 
-Mr. P — gate report   records=10,358,084  windows=5076  lot=10  errors_logged=173
+Mr. P — gate report   records=10,391,905  windows=5084  lot=10  errors_logged=173
 data: mrp/data   index sources: {'near': 'kalshi', 'aave': 'kalshi', 'zec': 'kalshi', 'dot': 'kalshi', 'hype': 'kalshi', 'ada': 'kalshi', 'sol': 'kalshi', 'doge': 'kalshi', 'xrp': 'kalshi', 'uniusd_rti': 'kalshi', 'wld': 'kalshi', 'link': 'kalshi', 'vvv': 'kalshi', 'ltc': 'kalshi', 'xlm': 'kalshi', 'sui': 'kalshi', 'hbar': 'kalshi', 'bch': 'kalshi', 'bnb': 'kalshi', 'eth': 'kalshi', 'shib': 'kalshi', 'btc': 'kalshi', 'pepeusd_rti': 'kalshi'}
 
-=== BTC 5-minute   windows=894   index=kalshi   settlement reproduced 891/891
+=== BTC 5-minute   windows=896   index=kalshi   settlement reproduced 893/893
 T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok$ PM ask p50 K ask p50 K bid p50 lock>0 maxlock
 -------------------------------------------------------------------------------------------------------------------------------
-   180  892  24.3%    98%       8.3         865    795      836     204         0      0.770         -         -      0       -
-   120  893  14.8%    98%       9.8         788    616      760     124         0      0.850         -         -      0       -
-    90  893  12.2%    99%      10.4         682    479      655     104         0      0.880         -         -      0       -
-    60  893   6.4%    99%      10.5         474    306      456      56         0      0.910         -         -      0       -
-    45  894   3.8%    99%      10.8         312    194      298      31         0      0.910         -         -      0       -
-    30  893   1.9%   100%      11.0         184    122      174      15         0      0.910         -         -      0       -
-    20  893   0.7%   100%      11.2          97     64       92       6         0      0.920         -         -      0       -
-    15  893   0.7%   100%      10.9          77     42       73       5         0      0.940         -         -      0       -
-    10  893   0.4%   100%      11.1          45     30       38       2         0      0.930         -         -      0       -
-     5  893   0.0%   100%      11.8          32     19       31       0         0      0.930         -         -      0       -
-     3  893   0.2%   100%      11.6          21      9       20       2         1      0.970         -         -      0       -
-     2  893   0.0%   100%      11.7          18      7       17       0         1      0.970         -         -      0       -
-     1  893   0.0%   100%      11.4          13      4       13       0         0      0.980         -         -      0       -
-  index speed (kalshi, 278326 prints): 1s max 162.74 p99.9 41.65 | 5s max 318.39 p99.9 97.17 | 10s max 506.41 p99.9 143.07 | 15s max 634.54 p99.9 181.73 | 30s max 668.62 p99.9 258.56 | 60s max 742.76 p99.9 358.27
+   180  894  24.3%    98%       8.3         867    797      837     204         0      0.770         -         -      0       -
+   120  895  14.7%    98%       9.9         789    616      761     124         0      0.850         -         -      0       -
+    90  895  12.2%    99%      10.4         683    480      656     104         0      0.880         -         -      0       -
+    60  895   6.4%    99%      10.5         475    306      457      56         0      0.910         -         -      0       -
+    45  896   3.8%    99%      10.8         312    194      298      31         0      0.910         -         -      0       -
+    30  895   1.9%   100%      11.0         184    122      174      15         0      0.910         -         -      0       -
+    20  895   0.7%   100%      11.2          97     64       92       6         0      0.920         -         -      0       -
+    15  895   0.7%   100%      10.9          77     42       73       5         0      0.940         -         -      0       -
+    10  895   0.4%   100%      11.1          45     30       38       2         0      0.930         -         -      0       -
+     5  895   0.0%   100%      11.8          32     19       31       0         0      0.930         -         -      0       -
+     3  895   0.2%   100%      11.6          21      9       20       2         1      0.970         -         -      0       -
+     2  895   0.0%   100%      11.7          18      7       17       0         1      0.970         -         -      0       -
+     1  895   0.0%   100%      11.4          13      4       13       0         0      0.980         -         -      0       -
+  index speed (kalshi, 279099 prints): 1s max 162.74 p99.9 41.64 | 5s max 318.39 p99.9 97.14 | 10s max 506.41 p99.9 143.07 | 15s max 634.54 p99.9 181.73 | 30s max 668.62 p99.9 258.12 | 60s max 742.76 p99.9 357.80
 
 === BTC 15-minute   windows=298   index=kalshi   settlement reproduced 297/297
 T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok$ PM ask p50 K ask p50 K bid p50 lock>0 maxlock
@@ -44,7 +44,7 @@ T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok
      3  298   0.0%   100%      15.9           2      2        1       0         9      0.740     0.999     0.999      1  +0.157
      2  298   0.0%   100%      15.8           2      2        2       0        12      0.930     0.999     0.999      1  +0.167
      1  298   0.0%   100%      16.1           3      1        3       0         0      0.960     0.999     0.999      1  +0.036
-  index speed (kalshi, 278326 prints): 1s max 162.74 p99.9 41.65 | 5s max 318.39 p99.9 97.17 | 10s max 506.41 p99.9 143.07 | 15s max 634.54 p99.9 181.73 | 30s max 668.62 p99.9 258.56 | 60s max 742.76 p99.9 358.27
+  index speed (kalshi, 279099 prints): 1s max 162.74 p99.9 41.64 | 5s max 318.39 p99.9 97.14 | 10s max 506.41 p99.9 143.07 | 15s max 634.54 p99.9 181.73 | 30s max 668.62 p99.9 258.12 | 60s max 742.76 p99.9 357.80
 
 === BTC 60-minute   windows=77   index=kalshi   settlement reproduced 77/77
 T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok$ PM ask p50 K ask p50 K bid p50 lock>0 maxlock
@@ -64,25 +64,25 @@ T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok
      3   77   0.0%   100%      32.5           1      0        0       0         -      0.990         -         -      0       -
      2   77   0.0%   100%      32.2           0      0        0       0         -          -         -         -      0       -
      1   77   0.0%   100%      32.6           0      0        0       0         -          -         -         -      0       -
-  index speed (kalshi, 278326 prints): 1s max 162.74 p99.9 41.65 | 5s max 318.39 p99.9 97.17 | 10s max 506.41 p99.9 143.07 | 15s max 634.54 p99.9 181.73 | 30s max 668.62 p99.9 258.56 | 60s max 742.76 p99.9 358.27
+  index speed (kalshi, 279099 prints): 1s max 162.74 p99.9 41.64 | 5s max 318.39 p99.9 97.14 | 10s max 506.41 p99.9 143.07 | 15s max 634.54 p99.9 181.73 | 30s max 668.62 p99.9 258.12 | 60s max 742.76 p99.9 357.80
 
-=== ETH 5-minute   windows=894   index=kalshi   settlement reproduced 891/891
+=== ETH 5-minute   windows=896   index=kalshi   settlement reproduced 893/893
 T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok$ PM ask p50 K ask p50 K bid p50 lock>0 maxlock
 -------------------------------------------------------------------------------------------------------------------------------
-   180  892  24.1%    97%       7.7         864    785      765     188         0      0.770         -         -      0       -
-   120  893  17.4%    98%       9.4         814    602      704     134         0      0.850         -         -      0       -
-    90  893  13.8%    98%       9.8         710    494      626     108         0      0.890         -         -      0       -
-    60  893   7.7%    99%      10.3         495    297      425      62         0      0.920         -         -      0       -
-    45  894   5.0%    99%      10.4         345    199      298      43         0      0.930         -         -      0       -
-    30  893   2.2%    99%      10.4         216    130      181      16         0      0.920         -         -      0       -
-    20  893   1.5%   100%      10.5         119     69      101      10         0      0.920         -         -      0       -
-    15  893   0.6%   100%      10.5          91     50       72       3         0      0.920         -         -      0       -
-    10  893   0.4%   100%      10.4          63     38       48       2         0      0.900         -         -      0       -
-     5  893   0.3%   100%      10.7          44     23       34       0         0      0.950         -         -      0       -
-     3  893   0.1%   100%      10.7          32     15       22       0         0      0.970         -         -      0       -
-     2  893   0.1%   100%      10.9          23      9       17       1         0      0.980         -         -      0       -
-     1  893   0.0%   100%      10.6          16      7       11       0         0      0.990         -         -      0       -
-  index speed (kalshi, 278326 prints): 1s max 4.19 p99.9 1.31 | 5s max 12.62 p99.9 3.06 | 10s max 16.66 p99.9 4.37 | 15s max 20.14 p99.9 5.48 | 30s max 21.25 p99.9 8.16 | 60s max 24.49 p99.9 11.86
+   180  894  24.0%    97%       7.7         866    787      765     188         0      0.770         -         -      0       -
+   120  895  17.3%    98%       9.4         816    602      705     134         0      0.850         -         -      0       -
+    90  895  13.7%    98%       9.8         711    495      627     108         0      0.890         -         -      0       -
+    60  895   7.7%    99%      10.3         495    297      425      62         0      0.920         -         -      0       -
+    45  896   5.0%    99%      10.4         345    199      298      43         0      0.930         -         -      0       -
+    30  895   2.2%    99%      10.4         216    130      181      16         0      0.920         -         -      0       -
+    20  895   1.5%   100%      10.5         119     69      101      10         0      0.920         -         -      0       -
+    15  895   0.6%   100%      10.4          91     50       72       3         0      0.920         -         -      0       -
+    10  895   0.4%   100%      10.3          63     38       48       2         0      0.900         -         -      0       -
+     5  895   0.3%   100%      10.6          44     23       34       0         0      0.950         -         -      0       -
+     3  895   0.1%   100%      10.7          32     15       22       0         0      0.970         -         -      0       -
+     2  895   0.1%   100%      10.9          23      9       17       1         0      0.980         -         -      0       -
+     1  895   0.0%   100%      10.5          16      7       11       0         0      0.990         -         -      0       -
+  index speed (kalshi, 279099 prints): 1s max 4.19 p99.9 1.31 | 5s max 12.62 p99.9 3.06 | 10s max 16.66 p99.9 4.37 | 15s max 20.14 p99.9 5.48 | 30s max 21.25 p99.9 8.15 | 60s max 24.49 p99.9 11.86
 
 === ETH 15-minute   windows=298   index=kalshi   settlement reproduced 297/297
 T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok$ PM ask p50 K ask p50 K bid p50 lock>0 maxlock
@@ -102,7 +102,7 @@ T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok
      3  298   0.0%   100%      16.6           2      2        1       0         0      0.740     0.996     0.999      0  -0.007
      2  298   0.0%   100%      17.1           2      1        2       0         0      0.980     0.998     0.999      0  -0.009
      1  298   0.0%   100%      16.2           1      0        0       0         -      0.980     0.999     0.999      0  -0.010
-  index speed (kalshi, 278326 prints): 1s max 4.19 p99.9 1.31 | 5s max 12.62 p99.9 3.06 | 10s max 16.66 p99.9 4.37 | 15s max 20.14 p99.9 5.48 | 30s max 21.25 p99.9 8.16 | 60s max 24.49 p99.9 11.86
+  index speed (kalshi, 279099 prints): 1s max 4.19 p99.9 1.31 | 5s max 12.62 p99.9 3.06 | 10s max 16.66 p99.9 4.37 | 15s max 20.14 p99.9 5.48 | 30s max 21.25 p99.9 8.15 | 60s max 24.49 p99.9 11.86
 
 === ETH 60-minute   windows=77   index=kalshi   settlement reproduced 77/77
 T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok$ PM ask p50 K ask p50 K bid p50 lock>0 maxlock
@@ -122,25 +122,25 @@ T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok
      3   77   0.0%   100%      37.7           1      1        0       0         -      0.920         -         -      0       -
      2   77   0.0%   100%      37.7           0      0        0       0         -          -         -         -      0       -
      1   77   0.0%   100%      38.8           0      0        0       0         -          -         -         -      0       -
-  index speed (kalshi, 278326 prints): 1s max 4.19 p99.9 1.31 | 5s max 12.62 p99.9 3.06 | 10s max 16.66 p99.9 4.37 | 15s max 20.14 p99.9 5.48 | 30s max 21.25 p99.9 8.16 | 60s max 24.49 p99.9 11.86
+  index speed (kalshi, 279099 prints): 1s max 4.19 p99.9 1.31 | 5s max 12.62 p99.9 3.06 | 10s max 16.66 p99.9 4.37 | 15s max 20.14 p99.9 5.48 | 30s max 21.25 p99.9 8.15 | 60s max 24.49 p99.9 11.86
 
-=== SOL 5-minute   windows=894   index=kalshi   settlement reproduced 891/891
+=== SOL 5-minute   windows=896   index=kalshi   settlement reproduced 893/893
 T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok$ PM ask p50 K ask p50 K bid p50 lock>0 maxlock
 -------------------------------------------------------------------------------------------------------------------------------
-   180  892  23.0%    98%       8.7         870    796      803     182         0      0.770         -         -      0       -
-   120  893  17.1%    98%      10.4         822    609      749     133         0      0.860         -         -      0       -
-    90  893  12.8%    99%      10.5         704    484      616      98         0      0.880         -         -      0       -
-    60  893   9.0%    99%      11.1         508    324      432      61         0      0.910         -         -      0       -
-    45  894   4.7%    99%      11.7         369    215      313      32         0      0.920         -         -      0       -
-    30  893   2.9%   100%      11.5         224    129      188      19         0      0.930         -         -      0       -
-    20  893   1.0%   100%      11.5          99     61       78       6         0      0.930         -         -      0       -
-    15  893   0.8%   100%      11.8          79     43       67       6         0      0.950         -         -      0       -
-    10  893   0.7%   100%      11.9          59     30       50       6         0      0.950         -         -      0       -
-     5  893   0.2%   100%      11.9          32     19       27       2         0      0.930         -         -      0       -
-     3  893   0.0%   100%      12.0          23     14       21       0         0      0.930         -         -      0       -
-     2  893   0.0%   100%      12.2          18     10       16       0         0      0.940         -         -      0       -
-     1  893   0.0%   100%      11.9          16      9       12       0         0      0.940         -         -      0       -
-  index speed (kalshi, 278326 prints): 1s max 0.32 p99.9 0.06 | 5s max 0.48 p99.9 0.14 | 10s max 0.59 p99.9 0.20 | 15s max 0.72 p99.9 0.23 | 30s max 0.82 p99.9 0.33 | 60s max 1.02 p99.9 0.47
+   180  894  22.9%    98%       8.7         872    798      804     182         0      0.770         -         -      0       -
+   120  895  17.1%    98%      10.4         824    611      751     133         0      0.860         -         -      0       -
+    90  895  12.7%    99%      10.5         706    485      618      98         0      0.880         -         -      0       -
+    60  895   8.9%    99%      11.1         510    325      434      61         0      0.910         -         -      0       -
+    45  896   4.7%    99%      11.6         370    215      313      32         0      0.930         -         -      0       -
+    30  895   2.9%   100%      11.4         225    130      188      19         0      0.930         -         -      0       -
+    20  895   1.0%   100%      11.4         100     62       79       6         0      0.930         -         -      0       -
+    15  895   0.8%   100%      11.8          80     43       67       6         0      0.950         -         -      0       -
+    10  895   0.7%   100%      11.9          59     30       50       6         0      0.950         -         -      0       -
+     5  895   0.2%   100%      11.8          32     19       27       2         0      0.930         -         -      0       -
+     3  895   0.0%   100%      11.9          23     14       21       0         0      0.930         -         -      0       -
+     2  895   0.0%   100%      12.1          18     10       16       0         0      0.940         -         -      0       -
+     1  895   0.0%   100%      11.9          16      9       12       0         0      0.940         -         -      0       -
+  index speed (kalshi, 279099 prints): 1s max 0.32 p99.9 0.06 | 5s max 0.48 p99.9 0.14 | 10s max 0.59 p99.9 0.20 | 15s max 0.72 p99.9 0.23 | 30s max 0.82 p99.9 0.33 | 60s max 1.02 p99.9 0.47
 
 === SOL 15-minute   windows=298   index=kalshi   settlement reproduced 297/297
 T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok$ PM ask p50 K ask p50 K bid p50 lock>0 maxlock
@@ -160,7 +160,7 @@ T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok
      3  298   0.0%   100%      20.0           5      4        2       0         0      0.900     0.999     0.999      1  +0.005
      2  298   0.0%   100%      20.0           3      2        2       0         0      0.770     0.999     0.999      0  -0.010
      1  298   0.0%   100%      19.9           1      1        1       0         0      0.940     0.999     0.999      0  -0.010
-  index speed (kalshi, 278326 prints): 1s max 0.32 p99.9 0.06 | 5s max 0.48 p99.9 0.14 | 10s max 0.59 p99.9 0.20 | 15s max 0.72 p99.9 0.23 | 30s max 0.82 p99.9 0.33 | 60s max 1.02 p99.9 0.47
+  index speed (kalshi, 279099 prints): 1s max 0.32 p99.9 0.06 | 5s max 0.48 p99.9 0.14 | 10s max 0.59 p99.9 0.20 | 15s max 0.72 p99.9 0.23 | 30s max 0.82 p99.9 0.33 | 60s max 1.02 p99.9 0.47
 
 === SOL 60-minute   windows=77   index=kalshi   settlement reproduced 77/77
 T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok$ PM ask p50 K ask p50 K bid p50 lock>0 maxlock
@@ -180,25 +180,25 @@ T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok
      3   77   0.0%   100%      39.4           2      0        2       0         0      0.990         -         -      0       -
      2   77   0.0%   100%      39.6           1      0        1       0         0      0.990         -         -      0       -
      1   77   0.0%   100%      40.3           0      0        0       0         -          -         -         -      0       -
-  index speed (kalshi, 278326 prints): 1s max 0.32 p99.9 0.06 | 5s max 0.48 p99.9 0.14 | 10s max 0.59 p99.9 0.20 | 15s max 0.72 p99.9 0.23 | 30s max 0.82 p99.9 0.33 | 60s max 1.02 p99.9 0.47
+  index speed (kalshi, 279099 prints): 1s max 0.32 p99.9 0.06 | 5s max 0.48 p99.9 0.14 | 10s max 0.59 p99.9 0.20 | 15s max 0.72 p99.9 0.23 | 30s max 0.82 p99.9 0.33 | 60s max 1.02 p99.9 0.47
 
-=== XRP 5-minute   windows=894   index=kalshi   settlement reproduced 891/891
+=== XRP 5-minute   windows=896   index=kalshi   settlement reproduced 893/893
 T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok$ PM ask p50 K ask p50 K bid p50 lock>0 maxlock
 -------------------------------------------------------------------------------------------------------------------------------
-   180  892  24.0%    98%       7.8         867    791      689     168         0      0.780         -         -      0       -
-   120  893  17.6%    98%       9.2         816    620      658     118         0      0.860         -         -      0       -
-    90  893  14.8%    99%       9.6         682    483      552     101         0      0.880         -         -      0       -
-    60  893   9.0%    99%      10.0         469    323      384      62         0      0.890         -         -      0       -
-    45  894   5.1%    99%      10.4         336    233      257      30         0      0.890         -         -      0       -
-    30  893   2.4%    99%      10.3         187    125      146      13         0      0.890         -         -      0       -
-    20  893   1.9%   100%      10.5         107     76       75       8         0      0.880         -         -      0       -
-    15  893   1.0%   100%      10.3          97     56       83       9         0      0.940         -         -      0       -
-    10  893   0.9%   100%      10.6          50     28       41       7         0      0.930         -         -      0       -
-     5  893   0.2%   100%      11.0          30     16       25       2         0      0.940         -         -      0       -
-     3  893   0.1%   100%      10.9          38     24       32       1         0      0.910         -         -      0       -
-     2  893   0.1%   100%      11.0          30     15       26       1         0      0.960         -         -      0       -
-     1  893   0.1%   100%      11.0          21     12       16       1         0      0.860         -         -      0       -
-  index speed (kalshi, 278327 prints): 1s max 0.00 p99.9 0.00 | 5s max 0.01 p99.9 0.00 | 10s max 0.01 p99.9 0.00 | 15s max 0.01 p99.9 0.00 | 30s max 0.01 p99.9 0.00 | 60s max 0.01 p99.9 0.01
+   180  894  23.9%    98%       7.8         869    793      690     168         0      0.780         -         -      0       -
+   120  895  17.5%    98%       9.2         818    621      660     118         0      0.860         -         -      0       -
+    90  895  14.7%    99%       9.6         684    484      553     101         0      0.880         -         -      0       -
+    60  895   8.9%    99%      10.0         470    324      385      62         0      0.890         -         -      0       -
+    45  896   5.1%    99%      10.4         336    233      257      30         0      0.890         -         -      0       -
+    30  895   2.3%    99%      10.3         187    125      146      13         0      0.890         -         -      0       -
+    20  895   1.9%   100%      10.5         107     76       75       8         0      0.880         -         -      0       -
+    15  895   1.0%   100%      10.2          97     56       83       9         0      0.940         -         -      0       -
+    10  895   0.9%   100%      10.6          50     28       41       7         0      0.930         -         -      0       -
+     5  895   0.2%   100%      11.0          30     16       25       2         0      0.940         -         -      0       -
+     3  895   0.1%   100%      10.9          38     24       32       1         0      0.910         -         -      0       -
+     2  895   0.1%   100%      11.0          30     15       26       1         0      0.960         -         -      0       -
+     1  895   0.1%   100%      11.0          21     12       16       1         0      0.860         -         -      0       -
+  index speed (kalshi, 279100 prints): 1s max 0.00 p99.9 0.00 | 5s max 0.01 p99.9 0.00 | 10s max 0.01 p99.9 0.00 | 15s max 0.01 p99.9 0.00 | 30s max 0.01 p99.9 0.00 | 60s max 0.01 p99.9 0.01
 
 === XRP 15-minute   windows=298   index=kalshi   settlement reproduced 297/297
 T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok$ PM ask p50 K ask p50 K bid p50 lock>0 maxlock
@@ -218,7 +218,7 @@ T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok
      3  298   0.0%   100%      18.1           6      2        4       0         0      0.990     0.971     0.999      4  +0.987
      2  298   0.0%   100%      17.8           6      1        3       0         0      0.990     0.005     0.999      4  +0.988
      1  298   0.0%   100%      17.8           8      3        4       0         0      0.980     0.005     0.999      4  +0.988
-  index speed (kalshi, 278327 prints): 1s max 0.00 p99.9 0.00 | 5s max 0.01 p99.9 0.00 | 10s max 0.01 p99.9 0.00 | 15s max 0.01 p99.9 0.00 | 30s max 0.01 p99.9 0.00 | 60s max 0.01 p99.9 0.01
+  index speed (kalshi, 279100 prints): 1s max 0.00 p99.9 0.00 | 5s max 0.01 p99.9 0.00 | 10s max 0.01 p99.9 0.00 | 15s max 0.01 p99.9 0.00 | 30s max 0.01 p99.9 0.00 | 60s max 0.01 p99.9 0.01
 
 === XRP 60-minute   windows=77   index=kalshi   settlement reproduced 77/77
 T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok$ PM ask p50 K ask p50 K bid p50 lock>0 maxlock
@@ -238,23 +238,23 @@ T-left    n  flip%  open% med|d|bps PM ask<=.99  <=.95 entry_ok ok&flip min|d|ok
      3   77   0.0%   100%      43.5           1      1        0       0         -      0.810         -         -      0       -
      2   77   0.0%   100%      43.7           1      1        0       0         -      0.810         -         -      0       -
      1   77   0.0%   100%      43.1           0      0        0       0         -          -         -         -      0       -
-  index speed (kalshi, 278327 prints): 1s max 0.00 p99.9 0.00 | 5s max 0.01 p99.9 0.00 | 10s max 0.01 p99.9 0.00 | 15s max 0.01 p99.9 0.00 | 30s max 0.01 p99.9 0.00 | 60s max 0.01 p99.9 0.01
+  index speed (kalshi, 279100 prints): 1s max 0.00 p99.9 0.00 | 5s max 0.01 p99.9 0.00 | 10s max 0.01 p99.9 0.00 | 15s max 0.01 p99.9 0.00 | 30s max 0.01 p99.9 0.00 | 60s max 0.01 p99.9 0.01
 
 Columns: PM = Polymarket US (0.01 ticks, leader ask / count with >= lot contracts), K = Kalshi (0.001 ticks). lock>0 = checkpoints where buying the leader on one venue and selling it on the other cleared both fees.
 entry_ok = state OPEN, PM leader ask <= 0.99 with >= lot contracts, positive net. ok&flip must be ZERO with margin before anything goes live.
 
 Cross-venue lock scan — every second of the last 5 minutes, Polymarket WebSocket book vs Kalshi snapshot (15-minute windows, same index):
  coin windows  seconds lock>0.4c  lock>1c longest run max margin max depth
-  btc     293    55905      1810     1154           7     +0.489       262
-  eth     293    52430      1112      741           5     +0.535        40
-  sol     293    51577       429      269           3     +0.371        85
-  xrp     293    49032       725      474          10     +0.988        88
+  btc     294    56085      1814     1155           7     +0.489       262
+  eth     294    52611      1120      744           5     +0.535        40
+  sol     294    51751       429      269           3     +0.371        85
+  xrp     294    49185       725      474          10     +0.988        88
 A lock is a same-second pair where buying the Up side on one venue and selling it on the other clears both taker fees with >= 10 contracts on both sides. 'longest run' = consecutive seconds it persisted.
 
 Polymarket state transitions:
-                    None -> OPEN                     before_end  x5236
-                    OPEN -> CLOSED                    after_end  x2775
-                    OPEN -> EXPIRED                   after_end  x1017
+                    None -> OPEN                     before_end  x5247
+                    OPEN -> CLOSED                    after_end  x2779
+                    OPEN -> EXPIRED                   after_end  x1019
                     None -> OPEN                      after_end  x12
                     None -> CLOSED                   before_end  x10
                   CLOSED -> OPEN                     before_end  x10
