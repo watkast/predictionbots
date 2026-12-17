@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T20:49:42Z",
+ "generated": "2026-12-17T23:56:11Z",
  "ok": true,
  "checks": [
   {
@@ -7,7 +7,7 @@
    "bot": "trend",
    "kind": "freshness",
    "ok": true,
-   "age_h": 18.2,
+   "age_h": 21.4,
    "max_h": 80,
    "last": "2026-12-17T02:35:01Z",
    "what": "main:reports/trend_paper.json",
@@ -18,9 +18,9 @@
    "bot": "mrp-record",
    "kind": "content",
    "ok": true,
-   "age_h": 0.5,
+   "age_h": 0.2,
    "max_h": 3,
-   "last": "2026-12-17T20:20:53Z",
+   "last": "2026-12-17T23:41:26Z",
    "what": "order-book recorder (rewrites mrp/REPORT.md about every 14 min; the data is the product)",
    "meaning": "order-book recorder (rewrites mrp/REPORT.md about every 14 min; the data is the product)",
    "error": null
@@ -30,7 +30,7 @@
    "bot": "benchmark",
    "kind": "content",
    "ok": true,
-   "age_h": 4.7,
+   "age_h": 7.8,
    "max_h": 40,
    "last": "2026-12-17T16:09:00Z",
    "what": "daily bot-benchmark replay (generated time in benchmark.json)",
@@ -42,9 +42,9 @@
    "bot": "site-deploy",
    "kind": "content",
    "ok": true,
-   "age_h": 2.3,
+   "age_h": 1.1,
    "max_h": 14,
-   "last": "2026-12-17T18:29:00Z",
+   "last": "2026-12-17T22:51:00Z",
    "what": "site build and deploy (the preview on mrp-data is published only after a deploy succeeds)",
    "meaning": "site build and deploy (the preview on mrp-data is published only after a deploy succeeds)",
    "error": null
@@ -54,9 +54,9 @@
    "bot": "site-deploy",
    "kind": "content",
    "ok": true,
-   "age_h": 2.3,
+   "age_h": 1.1,
    "max_h": 14,
-   "last": "2026-12-17T18:29:00Z",
+   "last": "2026-12-17T22:51:00Z",
    "what": "build time shown on the live site (predictmenot.com/markets/)",
    "meaning": "build time shown on the live site (predictmenot.com/markets/)",
    "error": null
@@ -66,9 +66,9 @@
    "bot": "site-deploy",
    "kind": "content",
    "ok": true,
-   "age_h": 2.3,
+   "age_h": 1.1,
    "max_h": 14,
-   "last": "2026-12-17T18:29:00Z",
+   "last": "2026-12-17T22:51:00Z",
    "what": "the same build time, reached at www.predictmenot.com",
    "meaning": "the same build time, reached at www.predictmenot.com",
    "error": null
