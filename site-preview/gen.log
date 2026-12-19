@@ -1,4 +1,4 @@
-series cache: 7115 entries from cache/series_meta.json
+series cache: 7152 entries from cache/series_meta.json
   https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
   https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
   https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
@@ -10,18 +10,11 @@ series cache: 7115 entries from cache/series_meta.json
   https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
   https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
   https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
-  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
-  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
-  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
-  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
-  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
-  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
-  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
-kalshi: 177963 open markets in 178 pages
-kalshi: 5471 series, 37 to fetch (5434 cached)
+kalshi: 183320 open markets in 184 pages
+kalshi: 5438 series, 19 to fetch (5419 cached)
 nws: forecasts for 23 of 23 stations
 odds: no ODDS_API_KEY; sports real-world odds off
 pmus market keys: ['active', 'archived', 'assetPriceTerms', 'bestAskQuote', 'bestBidQuote', 'category', 'closed', 'color', 'comboEnabled', 'contractTermsUrl', 'createdAt', 'description', 'endDate', 'ep3Status', 'ep3SyncedAt', 'eventSubcategory', 'feeCoefficient', 'gameStartTime', 'hidden', 'id', 'image', 'manualActivation', 'marketSides', 'marketType', 'minimumTradeQty', 'orderPriceMinTickSize', 'outcomePrices', 'outcomes', 'politics', 'protectedMarketAvailable', 'question', 'singlesRfqConfig', 'slug', 'sportsMarketType', 'sportsMarketTypeV2', 'startDate', 'status', 'subtitle', 'tags', 'title', 'titleShort', 'updatedAt']
-pmus: 66254 markets in 134 pages
-wrote 12425 series pages + index + sitemap to site/dist/markets
-weather: 276 contracts with market and forecast probabilities
+pmus: 70142 markets in 142 pages
+wrote 12739 series pages + index + sitemap to site/dist/markets
+weather: 210 contracts with market and forecast probabilities
