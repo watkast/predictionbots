@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T10:16:13.604205+00:00",
+ "updated_at": "2026-12-22T03:23:37.107519+00:00",
  "files": {
   "SPY": "/home/runner/work/predictionbots/predictionbots/data/trend/prices-SPY.parquet",
   "QQQ": "/home/runner/work/predictionbots/predictionbots/data/trend/prices-QQQ.parquet",
@@ -12,6 +12,7 @@
   "DBC": "/home/runner/work/predictionbots/predictionbots/data/trend/prices-DBC.parquet",
   "VNQ": "/home/runner/work/predictionbots/predictionbots/data/trend/prices-VNQ.parquet",
   "SHY": "/home/runner/work/predictionbots/predictionbots/data/trend/prices-SHY.parquet",
-  "BIL": "/home/runner/work/predictionbots/predictionbots/data/trend/prices-BIL.parquet"
+  "BIL": "/home/runner/work/predictionbots/predictionbots/data/trend/prices-BIL.parquet",
+  "fred": "/home/runner/work/predictionbots/predictionbots/data/trend/fred-DGS3MO.parquet"
  }
 }
