@@ -1,7 +1,7 @@
 {
  "entries": {
   "ensemble": {
-   "ticks": 47,
+   "ticks": 48,
    "rebalances": 3,
    "first": "2026-10-16",
    "last": "2026-12-21",
@@ -27,8 +27,8 @@
     "DBC": 0.032248,
     "VNQ": 0.064496
    },
-   "last_drift": 0.011099497340296548,
-   "stale_days": 1,
+   "last_drift": 0.011099497671726195,
+   "stale_days": 2,
    "sources": {
     "SPY": "yfinance",
     "QQQ": "yfinance",
