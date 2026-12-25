@@ -1,0 +1,38 @@
+series cache: 7376 entries from cache/series_meta.json
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+  https://external-api.kalshi.com/trade-api/v2/markets -> 429; retry
+kalshi: 143435 open markets in 144 pages
+kalshi: 5301 series, 0 to fetch (5301 cached)
+nws: forecasts for 23 of 23 stations
+odds: no ODDS_API_KEY; sports real-world odds off
+pmus market keys: ['active', 'archived', 'assetPriceTerms', 'bestBidQuote', 'category', 'closed', 'comboEnabled', 'contractTermsUrl', 'createdAt', 'description', 'endDate', 'ep3Status', 'ep3SyncedAt', 'eventSubcategory', 'feeCoefficient', 'gameStartTime', 'hidden', 'id', 'image', 'manualActivation', 'marketSides', 'marketType', 'minimumTradeQty', 'orderPriceMinTickSize', 'outcomePrices', 'outcomes', 'politics', 'protectedMarketAvailable', 'question', 'singlesRfqConfig', 'slug', 'sportsMarketType', 'sportsMarketTypeV2', 'startDate', 'status', 'tags', 'title', 'titleShort', 'updatedAt']
+pmus: 48775 markets in 99 pages
+wrote 11653 series pages + index + sitemap to site/dist/markets
+weather: 138 contracts with market and forecast probabilities
