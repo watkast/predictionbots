@@ -1,10 +1,10 @@
 # Trend paper book (signals only, no orders)
 
-generated 2027-01-01T02:55:39.015779+00:00
+generated 2027-01-02T02:46:21.463971+00:00
 
 | strategy | ticks | rebalances | NAV $ | pnl $ | costs $ | max DD | drift | price date | stale days | since |
 |---|---|---|---|---|---|---|---|---|---|---|
-| ensemble | 55 | 3 | 9558.75 | -441.25 | 5.11 | -0.0805 | 0.010 | 2026-12-31 | 1 | 2026-10-16 |
+| ensemble | 56 | 3 | 9558.75 | -441.25 | 5.11 | -0.0805 | 0.010 | 2026-12-31 | 2 | 2026-10-16 |
 
 ## ensemble: current vs target weights
 
